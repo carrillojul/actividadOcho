@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+body{
+    background-color: blue;
+}
+
+.contenedor {
+
+    width: 900px;
+    height: 900px;
+    background-color: #000000;
+    margin: 20px auto;
+    position: relative;
+    z-index: 10;
+}
+
+.sup{
+
+    width: 98%;
+    height: 100px;
+    background-color: blue;
+    position: sticky;
+    margin: 10px auto;
+    top: 5px;
+    z-index: 10;
+}
+
+.superiorinf{
+    background-color: cadetblue;
+    width: 70%;
+    height: 80%;
+    position: absolute;
+    top: 10px;
+    left: 125px;
+
+}
+
+.der{
+
+    background-color: grey;
+    width: 49%;
+    height: 599px;
+    position: relative;
+    top: 10px;
+    left: 3px;
+    
+
+}
+
+.der1{
+    background-color: gold;
+    width: 300px;
+    height: 200px;
+    position: relative;
+    top:40px;
+    left: 70px;
+
+}
+
+.der2{
+    background-color: gold;
+    width: 300px;   
+    height: 200px;
+    position: relative;
+    top:150px;
+    left: 70px;
+}
+
+.iz{
+
+    background-color: crimson;
+    float: right;
+    width: 49%;
+    height: 599px;
+    position: relative;
+    top: -589px;
+    right: 3px;
+}
+
+
+.iz1{
+    background-color: greenyellow;
+    width: 250px;
+    height: 150px;
+    position: relative;
+    top: 45px;
+    left: 120px;
+
+}
+
+.iz2{
+    background-color: greenyellow;
+    width: 150px;
+    height: 150px;
+    position: relative;
+    top: 70px;
+    left: 170px;
+    border-radius: 100%;
+
+}
+
+.iz3{
+    background-color: greenyellow;
+    width: 250px;
+    height: 150px;
+    position: relative;
+    top: 100px;
+    left: 120px;
+
+}
+
+.logo{
+    
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    position: fixed;
+    bottom: -200px;
+    left: 1150px;
+    z-index: 20;
+}
